@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "NewsData Headlines",
+  "version": "1.0.0",
+  "description": "Top 5 latest headlines in a popup, powered by the newsdata.io news API. Customizable category and country.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://newsdata.io/*"],
+  "action": {
+    "default_title": "NewsData Headlines",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
